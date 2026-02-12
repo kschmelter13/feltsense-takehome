@@ -1,0 +1,70 @@
+{
+  "ai_prediction": {
+    "prediction": "likely_ai",
+    "confidence": 0.85,
+    "reasoning": "The video's high production value (strength 0.9), novel concept (strength 0.8), and integration of a brand with humanoid robots suggest AI involvement in content creation. The fast-paced format and catchy tune are also common in AI-generated content."
+  },
+  "virality": {
+    "score": 78,
+    "reasoning": "The virality score is high due to several factors. The novel concept of using humanoid robots to promote a vodka brand (strength 0.8) provides a strong hook. The upbeat music and fast pacing (strength 0.85) create an emotional charge and encourage sharing. The call to action 'Shake Your Bots Off' (strength 0.7) further enhances shareability. The format is well-suited for social platforms (strength 0.9), maximizing its potential reach."
+  },
+  "distribution": {
+    "audiences": [
+      {
+        "group": "Tech Enthusiasts",
+        "why": "The use of humanoid robots and high-quality CGI will appeal to those interested in technology and futuristic concepts."
+      },
+      {
+        "group": "Social Media Users (18-35)",
+        "why": "The fast-paced editing, catchy music, and visual appeal are designed to capture the attention of this demographic."
+      },
+      {
+        "group": "Fans of Electronic Dance Music (EDM)",
+        "why": "The upbeat electronic dance track will resonate with this audience, enhancing the video's appeal."
+      },
+      {
+        "group": "Vodka Consumers",
+        "why": "The prominent brand integration and focus on the product will directly target consumers of Svedka Vodka and similar brands."
+      },
+      {
+        "group": "Advertising & Marketing Professionals",
+        "why": "The innovative concept and high production value make it a good example of modern advertising."
+      }
+    ],
+    "reasoning": "The content is designed to appeal to a broad audience through its visual appeal, music, and clever tagline. The primary target will be young adults who are active on social media and enjoy EDM. Secondary audiences include tech enthusiasts and those interested in advertising trends."
+  },
+  "signals": [
+    {
+      "name": "High production value",
+      "evidence": "The video features high-quality CGI, lighting, and sound design, indicating a significant investment in production.",
+      "strength": 0.9
+    },
+    {
+      "name": "Novel concept",
+      "evidence": "The video uses humanoid robots to promote a vodka brand, which is a unique and attention-grabbing concept.",
+      "strength": 0.8
+    },
+    {
+      "name": "Upbeat music and pacing",
+      "evidence": "The video uses a fast-paced, electronic dance track that is typical of social media content and creates a sense of excitement.",
+      "strength": 0.85
+    },
+    {
+      "name": "Brand integration",
+      "evidence": "The product is prominently displayed throughout the video, and the robots are shown drinking and enjoying the product.",
+      "strength": 0.75
+    },
+    {
+      "name": "Call to action",
+      "evidence": "The tagline 'Shake Your Bots Off' is a clever play on words that encourages viewers to engage with the brand.",
+      "strength": 0.7
+    },
+    {
+      "name": "Format fit for social platforms",
+      "evidence": "The video is short, visually engaging, and uses a catchy tune, all of which are characteristics of successful social media content.",
+      "strength": 0.9
+    }
+  ],
+  "content_type": "video",
+  "model_used": "gemini-2.0-flash-lite"
+}

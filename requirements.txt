@@ -1,0 +1,13 @@
+# Core
+pydantic>=2.5.0
+
+# LLM client
+google-genai>=1.0.0
+
+# Utilities
+python-dotenv==1.0.0
+
+# Development
+pytest==7.4.3
+black==23.11.0
+ruff==0.1.6

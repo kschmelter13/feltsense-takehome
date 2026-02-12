@@ -1,0 +1,61 @@
+{
+  "ai_prediction": {
+    "prediction": "likely_human",
+    "confidence": 0.8,
+    "reasoning": "The content exhibits several signals strongly indicative of human authorship. The 'Informal Tone' (strength: 0.8) and 'Lack of polish' (strength: 0.7), evidenced by slang, grammatical errors, and casual language, are common traits in human-written text. The 'Enthusiastic Expression' (strength: 0.9) and 'Personal Anecdote' (strength: 0.7) further suggest a human origin, as these elements often stem from genuine personal experiences and emotional expression, which are harder for AI to replicate convincingly."
+  },
+  "virality": {
+    "score": 35,
+    "reasoning": "The virality score is moderate. The 'Enthusiastic Expression' (strength: 0.9) and the positive personal experience could act as hooks, but the 'Simple Structure' (strength: 0.6) and lack of a strong, unique angle may limit shareability. The content's relatability is a positive factor, but the absence of a particularly novel or emotionally charged element reduces the potential for widespread virality. The informal tone might make it more accessible, but also less likely to be taken seriously by a broader audience."
+  },
+  "distribution": {
+    "audiences": [
+      {
+        "group": "Coffee Lovers",
+        "why": "The content's focus on a positive coffee experience, specifically a mocha latte, will resonate with individuals passionate about coffee."
+      },
+      {
+        "group": "Local Cafe Patrons",
+        "why": "The mention of a specific cafe will appeal to people who frequent the same establishment or are interested in local businesses."
+      },
+      {
+        "group": "Casual Social Media Users",
+        "why": "The informal tone and simple structure make it easy to digest and share among users who prefer lighthearted content."
+      },
+      {
+        "group": "Foodies",
+        "why": "The content will attract foodies who enjoy exploring new cafes and trying new menu items."
+      }
+    ],
+    "reasoning": "The content is most likely to be shared within communities that appreciate coffee, local businesses, and casual social interactions. The personal anecdote and enthusiastic expression create a relatable experience, making it suitable for audiences interested in food, local experiences, and simple, positive content."
+  },
+  "signals": [
+    {
+      "name": "Informal Tone",
+      "evidence": "Use of slang and casual language: 'freakin love it'.",
+      "strength": 0.8
+    },
+    {
+      "name": "Enthusiastic Expression",
+      "evidence": "Use of emphatic language: 'absolutely love', 'best mocha latte I think ive ever had'.",
+      "strength": 0.9
+    },
+    {
+      "name": "Personal Anecdote",
+      "evidence": "Sharing a personal experience at a specific location: 'I went to a cafe recently in glastonbury and i had the best mocha latte'.",
+      "strength": 0.7
+    },
+    {
+      "name": "Simple Structure",
+      "evidence": "Short sentences and straightforward structure.",
+      "strength": 0.6
+    },
+    {
+      "name": "Lack of polish",
+      "evidence": "Grammatical errors and informal writing style: 'I dont really know', 'ive'.",
+      "strength": 0.7
+    }
+  ],
+  "content_type": "text",
+  "model_used": "gemini-2.0-flash-lite"
+}

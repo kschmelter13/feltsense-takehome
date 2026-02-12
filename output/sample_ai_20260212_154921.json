@@ -1,0 +1,61 @@
+{
+  "ai_prediction": {
+    "prediction": "likely_ai",
+    "confidence": 0.85,
+    "reasoning": "The 'Generic Tone' signal with a strength of 0.8 and the 'Lack of Specificity' signal (strength 0.7) strongly suggest AI generation. The absence of a strong 'Hook' (strength 0.9) further supports this, as human-written content often aims to immediately capture the reader's attention. The structured approach (strength 0.7) is also a common trait of AI-generated content."
+  },
+  "virality": {
+    "score": 25,
+    "reasoning": "The low virality score is due to several factors. The 'Absence of Hooks' (strength 0.9) indicates a lack of immediate engagement. The 'Lack of Specificity' (strength 0.7) and 'Generic Tone' (strength 0.8) suggest the content is unlikely to create a strong emotional response or shareability. The 'Positive and Encouraging Tone' (strength 0.6) could provide some appeal, but it's not enough to overcome the other factors."
+  },
+  "distribution": {
+    "audiences": [
+      {
+        "group": "Beginner Learners",
+        "why": "The content's focus on skill acquisition and patience would resonate with individuals new to a subject or skill."
+      },
+      {
+        "group": "Self-Improvement Enthusiasts",
+        "why": "The optimistic tone and emphasis on progress align with the values of this audience."
+      },
+      {
+        "group": "Online Course Platforms",
+        "why": "The general advice could be used as introductory material for various online courses."
+      },
+      {
+        "group": "Productivity and Time Management Communities",
+        "why": "The structured approach to learning and skill development aligns with productivity-focused content."
+      }
+    ],
+    "reasoning": "The content's broad applicability makes it suitable for audiences interested in self-improvement and skill development. The generic nature of the advice, however, limits its appeal to more specific communities or niches. The content is suitable for broad audiences looking for general advice."
+  },
+  "signals": [
+    {
+      "name": "Generic Tone",
+      "evidence": "The text uses broad statements about learning, lacking specific examples or a distinct voice.",
+      "strength": 0.8
+    },
+    {
+      "name": "Structured Approach",
+      "evidence": "The content follows a clear, logical progression: starting with curiosity, moving to practice, and concluding with patience.",
+      "strength": 0.7
+    },
+    {
+      "name": "Lack of Specificity",
+      "evidence": "The text avoids concrete examples or anecdotes, making it applicable to any skill but less engaging.",
+      "strength": 0.7
+    },
+    {
+      "name": "Positive and Encouraging Tone",
+      "evidence": "The language is optimistic, emphasizing progress, improvement, and confidence-building.",
+      "strength": 0.6
+    },
+    {
+      "name": "Absence of Hooks",
+      "evidence": "The text lacks a strong opening hook or a compelling narrative to immediately grab the reader's attention.",
+      "strength": 0.9
+    }
+  ],
+  "content_type": "text",
+  "model_used": "gemini-2.0-flash-lite"
+}

@@ -1,0 +1,61 @@
+{
+  "ai_prediction": {
+    "prediction": "likely_human",
+    "confidence": 0.9,
+    "reasoning": "The video's signals strongly suggest human generation. The 'Natural conversation' signal with a strength of 0.9, along with 'Emotional reactions' (0.8 strength) and 'Humorous content' (0.9 strength), all point towards spontaneous, human interaction. The 'Relatable topic' signal (0.8 strength) further supports this, as human creators often draw on everyday experiences."
+  },
+  "virality": {
+    "score": 78,
+    "reasoning": "The virality score is high due to several factors. The 'Humorous content' signal (0.9) and the 'Emotional reactions' signal (0.8) indicate the potential for strong audience engagement and shareability. The 'Relatable topic' (0.8) and 'Search engine integration' (0.7) add to the content's accessibility and novelty, increasing the likelihood of it being shared across various platforms. The natural conversation style also contributes to the video's shareability."
+  },
+  "distribution": {
+    "audiences": [
+      {
+        "group": "General Internet Users",
+        "why": "The video's relatable topic and humorous elements make it broadly appealing. The use of a search engine query also makes it accessible to a wide audience."
+      },
+      {
+        "group": "Social Media Users (TikTok, Instagram, etc.)",
+        "why": "The short-form video format and the potential for emotional reactions and humor make it suitable for these platforms."
+      },
+      {
+        "group": "People Interested in Everyday Life",
+        "why": "The focus on a seemingly random question about yogurt packaging will resonate with people who enjoy lighthearted content about everyday topics."
+      },
+      {
+        "group": "Humor and Comedy Enthusiasts",
+        "why": "The video's humorous content, as indicated by the 'Humorous content' signal, will likely attract audiences who enjoy comedy and funny videos."
+      }
+    ],
+    "reasoning": "The distribution strategy should focus on platforms where short, engaging, and humorous content thrives. The video's relatability and emotional connection will make it shareable across various social media platforms."
+  },
+  "signals": [
+    {
+      "name": "Natural conversation",
+      "evidence": "The video features a casual conversation between two people, with natural pauses, laughter, and spontaneous reactions.",
+      "strength": 0.9
+    },
+    {
+      "name": "Relatable topic",
+      "evidence": "The discussion revolves around a seemingly random question about yogurt packaging, which is unexpected and relatable.",
+      "strength": 0.8
+    },
+    {
+      "name": "Emotional reactions",
+      "evidence": "Both individuals express genuine surprise, confusion, and amusement, creating an emotional connection with the audience.",
+      "strength": 0.8
+    },
+    {
+      "name": "Humorous content",
+      "evidence": "The unexpected question and the reactions it elicits create a funny and engaging atmosphere.",
+      "strength": 0.9
+    },
+    {
+      "name": "Search engine integration",
+      "evidence": "The video includes a search engine query, which is a modern way to search for information and is likely to be relatable to audiences.",
+      "strength": 0.7
+    }
+  ],
+  "content_type": "video",
+  "model_used": "gemini-2.0-flash-lite"
+}
