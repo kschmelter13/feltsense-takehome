@@ -4,11 +4,15 @@ A two-pass judge agent that evaluates `.txt` and `.mp4` content using Google Gem
 
 ## How to Run
 
-**1. Create and activate a virtual environment:**
+**1. Create a virtual environment:**
 
 ```bash
 python -m venv venv
+```
 
+**2. Activate it:**
+
+```bash
 # Windows PowerShell
 .\venv\Scripts\Activate.ps1
 
@@ -16,13 +20,13 @@ python -m venv venv
 source venv/bin/activate
 ```
 
-**2. Install dependencies:**
+**3. Install dependencies:**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-**3. Configure your API key:**
+**4. Configure your API key:**
 
 Create a `.env.local` file in the project root:
 
@@ -32,7 +36,7 @@ GEMINI_API_KEY=your_key_here
 
 Get a key at https://aistudio.google.com/apikey. **Note:** I initially hit rate limits on the free tier immediately (seemed weird). Adding a credit card for the paid plan resolved the issue.
 
-**4. Run the agent:**
+**5. Run the agent:**
 
 Place your files in the `input/` folder, then:
 
